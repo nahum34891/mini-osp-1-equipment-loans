@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache and test files
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Secrets and settings
+.env
+
+# Generated database files (schema.sql and seed.sql are kept)
+*.db
+*.sqlite
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.dbs
