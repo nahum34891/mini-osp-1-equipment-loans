@@ -18,4 +18,4 @@ __pycache__/
 # Editor and system files
 .vscode/
 .DS_Store
-Thumbs.dbs
+Thumbs.db
